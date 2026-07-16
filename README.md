@@ -6,6 +6,7 @@ I build projects in my spare time, centered around bots, automation frameworks, 
 
 Some of my notable projects include:
 - [ballsdex-packs](https://github.com/seiftheman/ballsdex-packs) – Packs package for Ballsdex v3.0.
+- [ballsdex-tutorial](https://github.com/seiftheman/ballsdex-tutorial) – Tutorial package for Ballsdex v3.0.
 - **FontsDex** – The Ballsdex concept reimagined with a typographic twist.
 - **Foreman** – A custom, handwritten sans-serif typeface.
 - **HCR2 Calculator** – A Discord bot that calculates vehicle tunes, parts, and upgrades for Hill Climb Racing 2.
